@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ROMA STYLE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf8f4;--ink:#1d1a16;--mut:#8a8175;--gold:#b8912b;--gold2:#9a7722;--card:#ffffff;--line:#eae4d9;--wa:#16a34a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo','Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(180deg,#fdfbf7,#f6f1e7);color:var(--ink);padding:52px 16px 42px;text-align:center;border-bottom:1px solid var(--line)}
+header h1{font-size:34px;font-weight:800;letter-spacing:5px;color:var(--gold);font-family:'Cairo',serif}
+header .rule{width:64px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:14px auto 0}
+header p{color:#6f675a;margin-top:12px;font-size:15px}
+.badgeline{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.badgeline span{border:1px solid var(--gold);color:var(--gold2);background:#fffdf8;border-radius:999px;padding:4px 14px;font-size:12.5px;font-weight:600}
+.filters{position:sticky;top:0;background:rgba(250,248,244,.94);backdrop-filter:blur(6px);z-index:5;padding:14px 0 10px;display:flex;gap:8px;justify-content:center;border-bottom:1px solid var(--line)}
+.filters button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 22px;font-size:15px;font-family:inherit;cursor:pointer}
+.filters button.on{background:linear-gradient(135deg,#c9a13a,var(--gold2));color:#fff;border-color:var(--gold);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;padding:20px 0 8px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,border-color .2s}
+.card:hover{box-shadow:0 10px 28px rgba(120,100,50,.14);border-color:#d8c99a}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;background:#f4f1ea;display:block}
+.card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .nm{font-size:14.5px;font-weight:600;line-height:1.45;min-height:2.9em}
+.card .sku{font-size:11.5px;color:var(--mut);direction:ltr;text-align:right}
+.card .pr{font-size:18px;font-weight:800;color:var(--gold2)}
+.card .pr small{font-size:12px;font-weight:600;color:var(--mut)}
+.ordbtn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#c9a13a,var(--gold2));color:#fff;text-decoration:none;border-radius:4px;padding:10px;font-size:14.5px;font-weight:700}
+.ordbtn svg{width:18px;height:18px;fill:#fff}
+#toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:#1d1a16;color:#fff;border-radius:10px;padding:10px 18px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:99}
+section.pay{margin:34px 0 10px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px 20px}
+section.pay h2{font-size:20px;margin-bottom:6px;color:var(--gold2)}
+section.pay .sub{color:var(--mut);font-size:14px;margin-bottom:18px}
+.steps{display:flex;flex-direction:column;gap:14px}
+.step{display:flex;gap:12px;align-items:flex-start}
+.step .n{background:linear-gradient(135deg,#c9a13a,var(--gold2));color:#fff;min-width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.step .t{flex:1;font-size:15px}
+.bank{margin-top:18px;background:#fdfbf5;border:1px dashed var(--gold);border-radius:8px;padding:16px}
+.bank h3{font-size:15.5px;margin-bottom:10px;color:var(--gold2)}
+.bank dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14.5px}
+.bank dt{color:var(--mut)}.bank dd{font-weight:600}
+.cod{margin-top:14px;font-size:14.5px;background:#f4faf5;border:1px solid #cfe8d4;border-radius:8px;padding:12px 16px}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:28px 16px 90px}
+.wafab{position:fixed;bottom:18px;left:18px;z-index:9;background:var(--wa);color:#fff;border-radius:999px;display:flex;align-items:center;gap:8px;padding:12px 18px;text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 8px 24px rgba(22,163,74,.4)}
+.wafab svg{width:22px;height:22px;fill:#fff}
+</style>
+</head>
+<body>
+<header>
+<h1 id="sn">ROMA STYLE</h1>
+<div class="rule"></div>
+<p>تشكيلة مختارة من أحدث الأحذية والحقائب النسائية · توصيل مجاني لكل الإمارات</p>
+<div class="badgeline"><span>✔ بضاعة أصلية</span><span>✔ توصيل مجاني</span><span>✔ دفع عند الاستلام</span></div>
+</header>
+<div class="wrap">
+<div class="filters" id="fl">
+<button data-c="all" class="on">الكل</button>
+<button data-c="أحذية">أحذية</button>
+<button data-c="حقائب">حقائب</button>
+</div>
+<div class="grid" id="grid"></div>
+<section class="pay" id="pay">
+<h2>طريقة الطلب والدفع</h2>
+<div class="sub">الطلب يتم عبر واتساب فقط — بدون تسجيل ولا حساب. <b>(رقم الواتساب للطلبات يُضاف قريباً)</b></div>
+<div class="steps">
+<div class="step"><div class="n">1</div><div class="t">اختار القطعة اللي عجبتك واضغط «اطلب عبر واتساب» — بتجهز رسالة الطلب تلقائياً.</div></div>
+<div class="step"><div class="n">2</div><div class="t">نأكدلك التوفر والسعر النهائي وعنوان التوصيل عالواتساب.</div></div>
+<div class="step"><div class="n">3</div><div class="t">ادفع بإحدى طريقتين: تحويل بنكي مسبق، أو نقداً عند الاستلام.</div></div>
+</div>
+<div class="bank">
+<h3>🏦 الدفع بالتحويل البنكي</h3>
+<dl>
+<dt>اسم الحساب:</dt><dd id="bkName">يُضاف قريباً</dd>
+<dt>البنك:</dt><dd id="bkBank">يُضاف قريباً</dd>
+<dt>رقم الحساب / الآيبان:</dt><dd id="bkIban" dir="ltr" style="text-align:right">يُضاف قريباً</dd>
+</dl>
+<div style="font-size:13.5px;color:var(--mut);margin-top:10px">بعد التحويل، ابعت صورة الإيصال عالواتساب لنفس الرقم ليتم تجهيز طلبك فوراً.</div>
+</div>
+<div class="cod">💵 <b>الدفع عند الاستلام</b> متاح كمان — تدفع كاش لمّا توصلك القطعة.</div>
+<div class="cod" style="background:#fdf8ec;border-color:#e3d3a4">🔄 <b>التبديل والاسترجاع:</b> التبديل متاح برسوم ٢٥ د.إ، والاسترجاع متاح حسب الحالة — التفاصيل عالواتساب.</div>
+</section>
+</div>
+<footer>ROMA STYLE · جميع الصور والموديلات من تشكيلة تورينو مودا ستايل · التوصيل مجاني · التبديل برسوم ٢٥ د.إ · الاسترجاع متاح</footer>
+<a class="wafab" id="wafab" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.6 1 1.3 1.8 2.3 2.4.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .6-.2 1.2z"/></svg>تواصل واتساب</a>
+<script>
+/* ================== إعدادات المتجر — عدّل من هنا فقط ================== */
+const CONFIG = {
+  storeName: "ROMA STYLE",          // اسم المتجر (مكان واحد يتغير منه)
+  whatsapp: "",                        // رقم الواتساب بالصيغة الدولية بدون + — فاضي مؤقتاً بانتظار رقم المتجر من علاء
+  flatProfit: 25,                      // ربح ثابت بالدرهم فوق سعر تورينو — قرار علاء (٢٥ د.إ للقطعة)
+  roundTo: 5,                          // تقريب السعر لأقرب 5 دراهم
+  bank: {
+    name: "يُضاف قريباً",             // اسم صاحب الحساب البنكي
+    bank: "يُضاف قريباً",             // اسم البنك
+    iban: "يُضاف قريباً"              // رقم الحساب / الآيبان
+  }
+};
+/* ================== المنتجات — src = سعر تورينو قبل الربح ================== */
+const PRODUCTS = [{"id": "16982", "sku": "HSQB14", "name": "صندل نسائي شفاف تريند", "cat": "أحذية", "src": 195.0, "img": "img/16982.jpg"}, {"id": "16974", "sku": "ZSQB110", "name": "صندل كاجوال من الجلد اللامع", "cat": "أحذية", "src": 185.0, "img": "img/16974.jpg"}, {"id": "16973", "sku": "ZSQB109", "name": "صندل ذو تصميم كلاسيكي أنيق", "cat": "أحذية", "src": 185.0, "img": "img/16973.jpg"}, {"id": "16972", "sku": "QXQ2052", "name": "نعال كعب بخامة من الشامواه", "cat": "أحذية", "src": 170.0, "img": "img/16972.jpg"}, {"id": "16971", "sku": "QSQH23", "name": "صندل كعب بلاتفورم عالي براق", "cat": "أحذية", "src": 195.0, "img": "img/16971.jpg"}, {"id": "16970", "sku": "QSQH22", "name": "صندل كعب بلاتفورم للحفلات", "cat": "أحذية", "src": 195.0, "img": "img/16970.jpg"}, {"id": "16969", "sku": "QSQH21", "name": "صندل كعب بلاتفورم مزين بالكريستال", "cat": "أحذية", "src": 190.0, "img": "img/16969.jpg"}, {"id": "16968", "sku": "QSQB104", "name": "صندل كعب رفيع ذو ألوان أنيقة", "cat": "أحذية", "src": 185.0, "img": "img/16968.jpg"}, {"id": "16967", "sku": "QSQ774", "name": "صندل كعب رفيع بمقدمة مدببة لامعة", "cat": "أحذية", "src": 185.0, "img": "img/16967.jpg"}, {"id": "16966", "sku": "QSQ744", "name": "صندل كعب رفيع شفاف", "cat": "أحذية", "src": 190.0, "img": "img/16966.jpg"}, {"id": "16981", "sku": "JD-239", "name": "حقيبة سهرة فخمة", "cat": "حقائب", "src": 170.0, "img": "img/16981.jpg"}, {"id": "16980", "sku": "JD-230", "name": "حقيبة سهرة بتصميم تريند", "cat": "حقائب", "src": 170.0, "img": "img/16980.jpg"}, {"id": "16979", "sku": "JD-199", "name": "حقيبة فخمة مزينة بأحجار لامعة", "cat": "حقائب", "src": 170.0, "img": "img/16979.jpg"}, {"id": "16978", "sku": "JD-171", "name": "حقيبة سهرة بتصميم لافت", "cat": "حقائب", "src": 160.0, "img": "img/16978.jpg"}, {"id": "16977", "sku": "JD-163", "name": "حقيبة سهرة براقة ومميزة", "cat": "حقائب", "src": 170.0, "img": "img/16977.jpg"}, {"id": "16976", "sku": "JD-159", "name": "حقيبة سهرة بتصميم عصري براق", "cat": "حقائب", "src": 170.0, "img": "img/16976.jpg"}, {"id": "16865", "sku": "JD-241", "name": "حقيبة سهرة بتصميم فخم", "cat": "حقائب", "src": 170.0, "img": "img/16865.jpg"}, {"id": "16864", "sku": "JD-198", "name": "حقيبة سهرة عصرية", "cat": "حقائب", "src": 170.0, "img": "img/16864.jpg"}, {"id": "16863", "sku": "JD-197", "name": "حقيبة يد سواريه مرصعة بالستراس", "cat": "حقائب", "src": 170.0, "img": "img/16863.jpg"}, {"id": "16862", "sku": "JD-195", "name": "حقيبة سهرة بشكل فيونكا مزينة باللآلئ", "cat": "حقائب", "src": 170.0, "img": "img/16862.jpg"}];
+/* ==================================================================== */
+const price = p => p.src + CONFIG.flatProfit;
+const waLink = msg => CONFIG.whatsapp ? "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg).replace(/%20/g,'+').replace(/\(/g,'%28').replace(/\)/g,'%29') : null;
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.getElementById('sn').textContent = CONFIG.storeName;
+document.getElementById('bkName').textContent = CONFIG.bank.name;
+document.getElementById('bkBank').textContent = CONFIG.bank.bank;
+document.getElementById('bkIban').textContent = CONFIG.bank.iban;
+const fab = document.getElementById('wafab');
+const fabLink = waLink("مرحباً، عندي استفسار عن منتجات " + CONFIG.storeName);
+if (fabLink) { fab.href = fabLink; }
+if (!CONFIG.whatsapp) {
+  const toast = document.createElement('div');
+  toast.id = 'toast';
+  toast.textContent = 'رقم الواتساب للطلبات يُضاف قريباً';
+  document.body.appendChild(toast);
+  let toastT = null;
+  document.addEventListener('click', e => {
+    const a = e.target.closest('.ordbtn, .wafab');
+    if (!a) return;
+    e.preventDefault();
+    toast.style.opacity = '1';
+    clearTimeout(toastT);
+    toastT = setTimeout(() => toast.style.opacity = '0', 2500);
+  });
+}
+function render(cat) {
+  const g = document.getElementById('grid');
+  g.innerHTML = '';
+  for (const p of PRODUCTS) {
+    if (cat !== 'all' && p.cat !== cat) continue;
+    const pr = price(p);
+    const msg = "مرحباً، بدي أطلب هالقطعة من " + CONFIG.storeName + ":\n" + p.name + "\nكود: " + p.sku + "\nالسعر: " + pr + " د.إ\nمتوفرة؟";
+    const el = document.createElement('div');
+    el.className = 'card';
+    el.innerHTML = '<img loading="lazy" src="' + p.img + '" alt="' + esc(p.name) + '">'
+      + '<div class="body"><div class="sku">' + esc(p.sku) + '</div>'
+      + '<div class="nm">' + esc(p.name) + '</div>'
+      + '<div class="pr">' + pr + ' <small>د.إ</small></div>'
+      + '<a class="ordbtn" target="_blank" rel="noopener" href="' + (waLink(msg) || '#') + '"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>اطلب عبر واتساب</a></div>';
+    g.appendChild(el);
+  }
+}
+document.getElementById('fl').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#fl button').forEach(x => x.classList.toggle('on', x === b));
+  render(b.dataset.c);
+});
+render('all');
+</script>
+</body>
+</html>
